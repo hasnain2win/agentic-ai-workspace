@@ -1,0 +1,38 @@
+
+debate_argument_task:
+  description: >
+    Using the research context, construct a compelling debate on the topic "{topic}".
+    Present both perspectives — supporting and opposing — using logical reasoning,
+    factual evidence, and rhetorical clarity. Each argument should build upon the
+    research findings to form a realistic, persuasive debate narrative.
+  expected_output: >
+    A structured markdown debate transcript:
+    # Debate on {topic}
+    ## Opening Statement
+    - A clear introduction summarizing the central issue.
+    ## Supporting Side
+    - 3–5 strong arguments in favor of the topic, supported by facts.
+    ## Opposing Side
+    - 3–5 counterarguments challenging the topic, backed by logic or data.
+    ## Summary
+    - Concluding remarks summarizing key takeaways from both sides.
+  agent: debater
+  output_file: output.debate_argument.md
+
+
+debate_judgment_task:
+  description: >
+    Review the entire debate on "{topic}" and evaluate both sides objectively.
+    Assess the strength, clarity, factual accuracy, and persuasiveness of each argument.
+    Conclude with a final verdict identifying which side presented a more compelling case.
+  expected_output: >
+    A markdown-formatted debate analysis including:
+    ## Evaluation Summary
+    - Overview of the debate’s strengths and weaknesses.
+    ## Argument Analysis
+    - Supporting Side: strengths, weaknesses, accuracy
+    - Opposing Side: strengths, weaknesses, accuracy
+    ## Verdict
+    - Which side wins and why (brief justification)
+  agent: judge
+  output_file: output/decide.md

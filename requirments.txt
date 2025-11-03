@@ -1,0 +1,18 @@
+python-dotenv
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+arxiv
+wikipedia
+rich
+langgraph-cli[inmem]
+pydantic
+faiss-cpu
+chromadb # for vector database
+sentence-transformers # for embedding models
+langchain-huggingface # for Huggingface models
+faiss-cpu # for FAISS vector store
+langchain_chroma # for Chroma vector store
+langchain-ollama
