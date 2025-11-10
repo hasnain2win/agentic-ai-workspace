@@ -1,0 +1,23 @@
+research_task:
+  description: >
+    Conduct a comprehensive research on {company_name}.
+    Include the company’s latest financials, products, market performance, leadership updates, 
+    competitors, and any major news or strategic moves as of {current_year}.
+  expected_output: >
+    A structured list of 8–10 bullet points highlighting the most relevant and recent findings 
+    about {company_name}.
+  agent: researcher
+
+
+analysis_task:
+  description: >
+    Review the research findings about {company_name} and expand them into a detailed 
+    professional report. Include sections such as Overview, Financial Performance, 
+    Strategic Initiatives, Market Position, Competitor Comparison, and Future Outlook.
+  expected_output: >
+    A detailed markdown-formatted report suitable for presentation to investors, 
+    managers, or business analysts.
+  agent: analyst
+  context:
+      - research_task
+  output_file: output/report.md

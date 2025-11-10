@@ -1,0 +1,27 @@
+find_tranding_company_task:
+  description: >
+    Find the most tranding company in {sector} by searching the latest news and financial developments
+  expected_output: >
+    A list of the most tranding company in {sector}
+  agent: tranding_company_finder
+  output_file: output/tranding_company.json
+
+financial_research_task:
+  description: >
+    Research the financial developments of the most tranding company in {sector}
+  expected_output: >
+    A detailed financial report of the most tranding company in {sector}
+  agent: financial_researcher
+  context:
+    - find_tranding_company_task
+  output_file: output/financial_report.json
+
+pick_best_company_task:
+  description: >
+    Pick the best company from the list of companies based on the financial report
+  expected_output: >
+    A list of the best company from the list of companies
+  agent: stock_picker
+  context:
+    - financial_research_task
+  output_file: output/best_company.json
